@@ -1,0 +1,52 @@
+
+.countdown-section {
+  padding: 45px 16px;
+  text-align: center;
+  color: #fff4dd;
+  background: linear-gradient(135deg, #4b0715, #781d2b);
+}
+
+.countdown-section h2 {
+  color: #f2cf83;
+  font-family: Georgia, serif;
+  margin: 12px 0 28px;
+}
+
+.eyebrow {
+  color: #e7c16e;
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+}
+
+.countdown-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.countdown-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 90px;
+  min-height: 85px;
+  border: 1px solid #e7c16e;
+  border-radius: 12px;
+  background: #fff6e9;
+  color: #581020;
+}
+
+.countdown-box span {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.countdown-box small {
+  color: #956b25;
+}
+
+.telugu {
+  margin-top: 25px;
+  color: #f2cf83;
+}

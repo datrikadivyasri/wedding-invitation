@@ -1,0 +1,229 @@
+
+.reception-page {
+  --wine: #650f25;
+  --deep-wine: #3e0716;
+  --gold: #e8c16f;
+  --cream: #fff4df;
+
+  min-height: 100vh;
+  padding: 40px 24px;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse at top, #86243a, transparent 60%),
+    linear-gradient(135deg, var(--wine), var(--deep-wine));
+}
+
+/* Header */
+.reception-header {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.telugu {
+  color: var(--gold);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.card-label {
+  color: #8b2437;
+  letter-spacing: 3px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.ornament,
+.divider {
+  color: var(--gold);
+  font-size: 1.5rem;
+  margin: 18px 0;
+}
+
+.reception-header h1 {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin: 15px 0;
+}
+
+/* Two-column content */
+.reception-content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 45px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 45px auto;
+}
+
+/* Couple illustration */
+.couple-section {
+  text-align: center;
+}
+
+.photo-frame {
+  display: block;
+  width: min(340px, 100%);
+  aspect-ratio: 1;
+  padding: 6px;
+  margin: 0 auto;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 0 35px #e8c16f44;
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.couple-caption {
+  color: var(--gold);
+  font-style: italic;
+  margin-top: 24px;
+}
+
+/* Cream details card */
+.reception-details {
+  width: 100%;
+  box-sizing: border-box;
+  padding: clamp(24px, 4vw, 45px);
+  border: 2px solid var(--gold);
+  border-radius: 22px;
+  background: var(--cream);
+  color: #5b1021;
+  text-align: center;
+  box-shadow: 0 18px 45px #1c020b55;
+  animation: cardReveal 0.8s ease both;
+}
+
+.reception-details h2 {
+  color: var(--wine);
+  line-height: 1.15;
+}
+
+.reception-details .couple-names {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2.2rem, 4.8vw, 3.2rem);
+}
+
+.reception-details h3 {
+  color: #9b6222;
+  font-size: 1.6rem;
+}
+
+.reception-details .telugu {
+  color: #8b2437;
+  font-size: 1rem;
+}
+
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e7d7b8;
+  text-align: left;
+}
+
+.detail-icon {
+  font-size: 1.5rem;
+}
+
+.detail-row small {
+  color: #9b6222;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.detail-row p {
+  margin: 6px 0 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.closing-message {
+  margin-top: 28px;
+  line-height: 1.8;
+}
+
+/* Footer */
+.reception-footer {
+  padding-top: 15px;
+  text-align: center;
+}
+
+.reception-footer a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.reception-footer a:hover {
+  text-decoration: underline;
+}
+
+.invitation-navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+/* Animations */
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 750px) {
+  .reception-page {
+    padding: 30px 16px;
+  }
+
+  .reception-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+    margin: 32px auto;
+  }
+
+  .photo-frame {
+    width: min(250px, 80vw);
+  }
+
+  .reception-details {
+    padding: 25px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-frame,
+  .reception-details {
+    animation: none;
+  }
+
+}

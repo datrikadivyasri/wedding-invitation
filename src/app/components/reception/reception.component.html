@@ -1,0 +1,93 @@
+
+<section class="reception-page">
+
+  <!-- Header -->
+  <!-- <header class="reception-header">
+    <h1>Wedding Reception</h1>
+  </header> -->
+
+  <!-- Main reception content -->
+  <main class="reception-content">
+
+    <div class="couple-section">
+      <div class="photo-frame">
+        <img
+          src="assets/images/recep2.jpg"
+          alt="Illustration of the bride and groom" />
+      </div>
+
+      <p class="couple-caption">
+        Two hearts. One beautiful journey.
+      </p>
+    </div>
+
+    <article class="reception-details">
+
+      <p class="card-label">YOU ARE CORDIALLY INVITED TO</p>
+      <h3>{{ weddingService.reception.title }}</h3>
+<br>
+      <h2 class="couple-names">{{ weddingService.coupleNames }}</h2>
+
+      <div class="divider">❧ ✦ ❧</div>
+
+      
+
+      <div class="detail-row">
+        <span class="detail-icon">📅</span>
+        <div>
+          <small>DATE</small>
+          <p>{{ weddingService.reception.date }}</p>
+        </div>
+      </div>
+
+      <div class="detail-row">
+        <span class="detail-icon">🕰️</span>
+        <div>
+          <small>TIME</small>
+          <p>{{ weddingService.reception.time }}</p>
+        </div>
+      </div>
+
+      <div class="detail-row">
+        <span class="detail-icon">📍</span>
+        <div>
+          <small>VENUE</small>
+          <p>{{ weddingService.reception.venue }}</p>
+          <a
+            class="venue-maps-link"
+            [href]="mapsUrl"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span aria-hidden="true"></span>
+            <span>Get Directions on Google Maps</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- <p class="closing-message">
+        Your presence will make our celebration
+        even more special.
+      </p> -->
+
+      <!-- <p class="telugu">
+        మీ రాక కోసం ఎదురుచూస్తున్నాము ❤️
+      </p> -->
+
+    </article>
+  </main>
+
+  <!-- Footer navigation -->
+  <footer class="reception-footer">
+    <div class="ornament">✦ ❀ ✦</div>
+
+    <p>With Love, Joy and Blessings</p>
+
+    <nav class="invitation-navigation" aria-label="Invitation navigation">
+      <a routerLink="/wedding">← Back to Wedding Invitation</a>
+      <br>
+      <a routerLink="/"> ➜Return to invitation home ⤿🏠︎ </a>
+    </nav>
+  </footer>
+
+</section>

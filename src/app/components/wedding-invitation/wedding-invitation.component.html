@@ -1,0 +1,83 @@
+
+<section class="invitation-page">
+
+  <article class="invitation-card">
+
+    <p class="invitation-title">Wedding Invitation</p>
+
+    <p class="card-ornament">✦ ❀ ✦</p>
+
+    <img
+      class="couple-illustration"
+      src="assets/images/couple-illustration.png"
+      alt="Illustration of the couple" />
+
+    <!-- <p class="elder-blessing">
+      WITH THE BLESSINGS OF OUR ELDERS
+    </p> -->
+    <p class="card-subtitle">Together Begins Forever</p>
+    <p class="invitation-intro">
+      With immense joy and love, we cordially invite you to celebrate the wedding of
+    </p>
+
+    <h1 class="couple-names">
+      <span>{{ weddingService.groomName }}</span>
+      <span class="couple-heart" aria-hidden="true">❤️</span>
+      <span>{{ weddingService.brideName }}</span>
+    </h1>
+
+    <div class="gold-divider">❧ ✦ ❧</div>
+
+    <!-- <h2>{{ weddingService.wedding.title }}</h2> -->
+
+    <div class="event-details">
+      <div class="detail-row">
+        <span class="detail-icon" aria-hidden="true">📅</span>
+        <div>
+          <small>SUMUHURTHAM</small>
+          <p>Sunday, 13th December, 2026 at 9:01 AM</p>
+        </div>
+      </div>
+
+      <div class="detail-row">
+        <span class="detail-icon" aria-hidden="true">📍</span>
+        <div>
+          <small>VENUE</small>
+          <p>{{ weddingService.wedding.venue }}</p>
+          <a
+            class="venue-maps-link"
+            [href]="weddingMapsUrl"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span aria-hidden="true"></span>
+            <span>Get Directions on Google Maps</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <p class="blessing">
+      {{ weddingService.teluguMessage }}
+    </p>
+
+    <div class="reception-invitation">
+      <p class="card-ornament">✦ ❀ ✦</p>
+      <p><small>THE CELEBRATION CONTINUES</small></p>
+      <p>We warmly invite you to join us for the reception.</p>
+    </div>
+    <a
+      class="reception-link"
+      routerLink="/reception">
+      <strong><span aria-hidden="true">✦</span> View Reception Invitation <span aria-hidden="true">→</span></strong>
+    </a>
+
+    <a routerLink="/" class="back-link">
+      ← Back to invitation home
+    </a>
+
+  </article>
+
+  <app-countdown></app-countdown>
+
+</section>

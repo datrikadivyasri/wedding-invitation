@@ -25,8 +25,9 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
               "src/styles.css"
-            ],
+],
             "scripts": []
           },
           "configurations": {
@@ -87,12 +88,16 @@
               "src/assets"
             ],
             "styles": [
+              "node_modules/bootstrap/dist/css/bootstrap.min.css",
               "src/styles.css"
-            ],
+],
             "scripts": []
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "10d063df-0524-4707-9355-716a2e7b9fa9"
   }
 }

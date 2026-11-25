@@ -1,0 +1,243 @@
+
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.invitation-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  padding: 32px 16px;
+
+  background:
+    radial-gradient(ellipse at top, #84283d, transparent 65%),
+    linear-gradient(135deg, #650f25, #3e0716);
+}
+
+.invitation-page app-countdown {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+}
+
+.invitation-card {
+  width: 100%;
+  max-width: 720px;
+  box-sizing: border-box;
+  padding: clamp(24px, 5vw, 52px);
+
+  background: #fff4df;
+  color: #650f25;
+
+  border: 2px solid #e8c16f;
+  border-radius: 22px;
+  box-shadow: 0 18px 45px #1c020b55;
+
+  text-align: center;
+  overflow-wrap: anywhere;
+
+  animation: invitationEnter 0.7s ease both;
+}
+
+.invitation-title {
+  margin: 0;
+  color: #9b6222;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.7rem, 4vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.card-ornament,
+.gold-divider {
+  color: #b98231;
+  font-size: 1.5rem;
+  margin: 18px 0;
+}
+
+.couple-illustration {
+  display: block;
+  width: min(220px, 70%);
+  aspect-ratio: 1;
+  margin: 0 auto 20px;
+  border: 3px solid #e8c16f;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 22px #b9823155;
+}
+
+.invitation-intro {
+  max-width: 520px;
+  margin: 14px auto 18px;
+  color: #b98231;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.05rem, 2.8vw, 1.35rem);
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.card-subtitle {
+  color: #a36c2a;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.invitation-card h1 {
+  color: #650f25;
+  line-height: 1.15;
+  margin: 12px 0 20px;
+}
+
+.invitation-card .couple-names {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(3rem, 8vw, 5rem);
+  line-height: 1.08;
+}
+
+.couple-names > span {
+  display: block;
+}
+
+.couple-heart {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.55em;
+  vertical-align: middle;
+}
+
+.event-details {
+  max-width: 500px;
+  margin: 24px auto;
+  padding: 4px 20px;
+  border: 1px solid #e7d7b8;
+  border-radius: 16px;
+  background: #fffaf0;
+  text-align: left;
+}
+
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 15px 0;
+}
+
+.detail-row + .detail-row {
+  border-top: 1px solid #e7d7b8;
+}
+
+.detail-icon {
+  font-size: 1.4rem;
+}
+
+.detail-row small {
+  color: #9b6222;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.detail-row p {
+  margin: 5px 0 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.blessing {
+  color: #8b2437;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-style: italic;
+  line-height: 1.5;
+  margin: 24px 0;
+}
+
+.reception-link {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 12px;
+  padding: 20px;
+  border: 2px solid #d6a64c;
+  border-radius: 14px;
+  color: #fff4df;
+  text-decoration: none;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #7a1930, #4b091a);
+  box-shadow: 0 8px 20px #650f2544, inset 0 0 0 1px #fff4df22;
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.reception-link strong {
+  display: block;
+}
+
+.reception-link strong {
+  color: #ffe2a1;
+  font-size: 1.15rem;
+  letter-spacing: 0.025em;
+}
+
+.reception-link:hover,
+.reception-link:focus-visible {
+  background: linear-gradient(135deg, #8b2437, #5b1021);
+  box-shadow: 0 11px 26px #650f2555, inset 0 0 0 1px #fff4df44;
+  transform: translateY(-2px);
+}
+
+.reception-invitation {
+  margin-top: 24px;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 24px;
+  color: #650f25;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes invitationEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .invitation-page {
+    padding: 16px 10px;
+  }
+
+  .invitation-card {
+    padding: 24px 16px;
+    border-radius: 16px;
+  }
+
+  .event-details {
+    padding: 4px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .invitation-card {
+    animation: none;
+  }
+
+  .reception-link {
+    transition: none;
+  }
+}
