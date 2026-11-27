@@ -75,7 +75,7 @@
   text-decoration: none;
   background: linear-gradient(145deg, #7d1d35, #450a1a);
   box-shadow: 0 0 0 5px #e8c16f12, 0 0 35px #e8c16f35;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform .25s, box-shadow .25s;
 }
 
 .couple-invitation:hover,
@@ -90,13 +90,31 @@
 }
 
 .image-frame {
+  position: relative;
   display: block;
   width: 100%;
   aspect-ratio: 1;
   overflow: hidden;
-  padding: 3px;
-  border: 2px solid var(--gold);
+  padding: 6px;
+  border: 3px solid #f1ce7b;
   border-radius: 50%;
+  outline: 1px solid #f1ce7b;
+  outline-offset: 7px;
+  background: linear-gradient(145deg, #7a1930, #e8c16f, #650f25);
+  box-shadow:
+    0 0 0 12px #e8c16f12,
+    0 0 38px #e8c16f55,
+    0 18px 36px #16030b88;
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.image-frame::after {
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #fff1c8;
+  border-radius: 50%;
+  content: '';
+  pointer-events: none;
 }
 
 .image-frame img {
@@ -105,6 +123,18 @@
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 10%;
+  transform: scale(1.06);
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
 }
 
 .open-prompt {
@@ -113,7 +143,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .couple-invitation {
+  .couple-invitation,
+  .image-frame {
     transition: none;
+    animation: none;
   }
 }
