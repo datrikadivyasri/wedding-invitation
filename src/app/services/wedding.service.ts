@@ -23,7 +23,7 @@ export class WeddingService {
   reception = {
     title: 'Wedding Reception',
     date: '15 December, 2026',
-    time: '07:00 PM onwards',
+    time: '7:00 PM',
     venue: 'Sri Laxmi Kalyanamandapam, Armoor Road, Nizamabad.',
   };
 
