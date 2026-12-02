@@ -142,6 +142,47 @@
   font-size: 0.95rem;
 }
 
+@media (max-width: 600px) {
+  .welcome-page {
+    min-height: 100vh;
+    min-height: 100svh;
+    justify-content: flex-start;
+    padding: max(12px, env(safe-area-inset-top, 0px)) 16px 24px;
+  }
+
+  .welcome-header {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+
+  .welcome-mantra {
+    margin-bottom: 8px;
+  }
+
+  .welcome-name {
+    font-size: clamp(2.5rem, 10vw, 3.2rem);
+  }
+
+  .welcome-title {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 9vw, 2.8rem);
+  }
+
+  .welcome-ornament {
+    margin: 8px 0 0;
+  }
+
+  .couple-invitation {
+    width: min(320px, 88vw);
+    gap: 14px;
+    padding: 14px 14px 18px;
+  }
+
+  .open-prompt {
+    margin-top: 12px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .couple-invitation,
   .image-frame {
